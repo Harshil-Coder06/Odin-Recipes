@@ -1,1 +1,1 @@
-# Odin-Recipes
+A basic Recipe Website containing an index with different pages linked to the index. Prioritizes the usage of links, html tags, and clean code.
